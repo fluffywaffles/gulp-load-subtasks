@@ -12,15 +12,9 @@
     "path-ends-with": "^0.2.2"
   },
   "devDependencies": {
-    "coffee-script": "^1.10.0",
-    "del": "^2.0.2",
     "gulp": "^4.0.2",
-    "gulp-coffee": "^3.0.3",
-    "gulp-livescript": "^3.0.1",
     "gulp-load-plugins": "^2.0.2",
     "gulp-mocha": "^7.0.2",
-    "gulp-rename": "^1.2.2",
-    "livescript": "^1.4.0"
   },
   "scripts": {
     "test": "gulp"

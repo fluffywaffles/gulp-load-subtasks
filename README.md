@@ -35,7 +35,7 @@ npm i --save-dev gulp-load-subtasks
 * **gulp-load-subtasks** (You are here!)
   * Supports globbing
   * Opinionated
-  * Fully supports coffee/livescript tasks, gulpfiles
+  * No coffee/livescript support
   * Works with and is heavily inspired by
     [gulp-load-plugins](https://github.com/jackfranklin/gulp-load-plugins)
   * **Intention**: ability to import sets of related tasks into any Gulp
@@ -63,23 +63,6 @@ var gulp = require('gulp')
 // pass the plugins along so that your tasks can use them
 $.loadSubtasks('dir', $)
 ```
-
-You can also use gulp-load-subtasks with CoffeeScript and LiveScript!
-
-Just change your require statement to
-
-```coffee
-# in gulpfile.coffee
-(require 'gulp-load-subtasks/coffee')('dir')
-```
-
-```ls
-# in gulpfile.ls
-(require 'gulp-load-subtasks/livescript')('dir')
-```
-
-and it will load `dir/**/*.tasks.coffee` or `dir/**/*.tasks.ls` by default
-instead.
 
 #### Basic Example (with directory structure)
 
